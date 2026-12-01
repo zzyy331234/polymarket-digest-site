@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-01T15:04:19",
+  "ran_at": "2026-12-01T15:30:31",
   "mode": "paper_trade",
   "discipline_version": "vNext-mr-core",
   "discipline_buckets": {
@@ -36,7 +36,7 @@
   },
   "ready_count": 2,
   "ready_buckets": {
-    "research": 2
+    "main_pool": 2
   },
   "latest_count": 14,
   "opened": 0,
