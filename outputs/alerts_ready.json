@@ -14,12 +14,8 @@
       "better classified as carry_no than trend",
       "cluster=us_election"
     ],
-    "risk_flags": [
-      "cooldown_active"
-    ],
-    "advisory_flags": [
-      "cooldown_active"
-    ],
+    "risk_flags": [],
+    "advisory_flags": [],
     "blocking_flags": [],
     "yes_price": 0.0005,
     "no_price": 0.9995,
@@ -39,7 +35,7 @@
       "liquidity": 2848619.495,
       "volume": 54805188.48775802,
       "latest_ts": "2026-12-01T16:46:02",
-      "history_points": 542,
+      "history_points": 377,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
@@ -48,15 +44,15 @@
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
       "trend_slope_24h": 0.0,
-      "pct_rank_7d": 0.3025830258302583,
-      "pct_rank_30d": 0.3025830258302583,
+      "pct_rank_7d": 0.4350132625994695,
+      "pct_rank_30d": 0.4350132625994695,
       "noise_score": 0.0,
       "hours_to_event": 16975.23277777778,
       "event_time": "2028-11-08",
       "spread": null
     },
     "cluster": "us_election",
-    "pipeline_score": 0.6799999999999999,
+    "pipeline_score": 0.71,
     "market_url": "https://polymarket.com/question/will-oprah-winfrey-win-the-2028-democratic-presidential-nomination",
     "templates": {
       "short": "[carry_no] NO conf=0.71 | Will Oprah Winfrey win the 2028 Democratic presidential nomination? | https://polymarket.com/question/will-oprah-winfrey-win-the-2028-democratic-presidential-nomination",
@@ -80,12 +76,8 @@
       "better classified as carry_no than trend",
       "cluster=us_election"
     ],
-    "risk_flags": [
-      "cooldown_active"
-    ],
-    "advisory_flags": [
-      "cooldown_active"
-    ],
+    "risk_flags": [],
+    "advisory_flags": [],
     "blocking_flags": [],
     "yes_price": 0.0005,
     "no_price": 0.9995,
@@ -105,7 +97,7 @@
       "liquidity": 2788924.17327,
       "volume": 43082703.718866006,
       "latest_ts": "2026-12-01T16:46:02",
-      "history_points": 542,
+      "history_points": 377,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
@@ -114,15 +106,15 @@
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
       "trend_slope_24h": 0.0,
-      "pct_rank_7d": 0.3025830258302583,
-      "pct_rank_30d": 0.3025830258302583,
+      "pct_rank_7d": 0.4350132625994695,
+      "pct_rank_30d": 0.4350132625994695,
       "noise_score": 0.0,
       "hours_to_event": 16975.23277777778,
       "event_time": "2028-11-08",
       "spread": null
     },
     "cluster": "us_election",
-    "pipeline_score": 0.6799999999999999,
+    "pipeline_score": 0.71,
     "market_url": "https://polymarket.com/question/will-phil-murphy-win-the-2028-democratic-presidential-nomination-611",
     "templates": {
       "short": "[carry_no] NO conf=0.71 | Will Phil Murphy win the 2028 Democratic presidential nomination? | https://polymarket.com/question/will-phil-murphy-win-the-2028-democratic-presidential-nomination-611",
@@ -146,12 +138,8 @@
       "better classified as carry_no than trend",
       "cluster=other"
     ],
-    "risk_flags": [
-      "cooldown_active"
-    ],
-    "advisory_flags": [
-      "cooldown_active"
-    ],
+    "risk_flags": [],
+    "advisory_flags": [],
     "blocking_flags": [],
     "yes_price": 0.0115,
     "no_price": 0.9885,
@@ -171,24 +159,24 @@
       "liquidity": 423508.13653,
       "volume": 17802969.764128998,
       "latest_ts": "2026-12-01T16:46:02",
-      "history_points": 542,
+      "history_points": 377,
       "chg_1h": 0.0,
       "chg_4h": -0.28125,
       "chg_24h": -0.28125,
       "chg_7d": null,
-      "rsi_14": 0.15457926523443177,
+      "rsi_14": 0.15457925960100738,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
       "trend_slope_24h": 0.0,
-      "pct_rank_7d": 0.17896678966789667,
-      "pct_rank_30d": 0.17896678966789667,
+      "pct_rank_7d": 0.2572944297082228,
+      "pct_rank_30d": 0.2572944297082228,
       "noise_score": 0.0,
       "hours_to_event": 727.2327777777778,
       "event_time": "2027-01-01",
       "spread": null
     },
     "cluster": "other",
-    "pipeline_score": 0.6,
+    "pipeline_score": 0.63,
     "market_url": "https://polymarket.com/question/xi-jinping-out-before-2027",
     "templates": {
       "short": "[carry_no] NO conf=0.63 | Xi Jinping out before 2027? | https://polymarket.com/question/xi-jinping-out-before-2027",
@@ -212,12 +200,8 @@
       "better classified as carry_no than trend",
       "cluster=other"
     ],
-    "risk_flags": [
-      "cooldown_active"
-    ],
-    "advisory_flags": [
-      "cooldown_active"
-    ],
+    "risk_flags": [],
+    "advisory_flags": [],
     "blocking_flags": [],
     "yes_price": 0.0095,
     "no_price": 0.9905,
@@ -237,24 +221,24 @@
       "liquidity": 261269.10537,
       "volume": 29085722.054818995,
       "latest_ts": "2026-12-01T16:46:02",
-      "history_points": 542,
+      "history_points": 377,
       "chg_1h": 0.0,
       "chg_4h": -0.24000000000000007,
       "chg_24h": -0.24000000000000007,
       "chg_7d": null,
-      "rsi_14": 0.06571255396318065,
+      "rsi_14": 0.06571255398411324,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
       "trend_slope_24h": 0.0,
-      "pct_rank_7d": 0.17896678966789667,
-      "pct_rank_30d": 0.17896678966789667,
+      "pct_rank_7d": 0.2572944297082228,
+      "pct_rank_30d": 0.2572944297082228,
       "noise_score": 0.0,
       "hours_to_event": 727.2327777777778,
       "event_time": "2027-01-01",
       "spread": null
     },
     "cluster": "other",
-    "pipeline_score": 0.6,
+    "pipeline_score": 0.63,
     "market_url": "https://polymarket.com/question/putin-out-before-2027-346",
     "templates": {
       "short": "[carry_no] NO conf=0.63 | Putin out as President of Russia by December 31, 2026? | https://polymarket.com/question/putin-out-before-2027-346",

@@ -1,4 +1,4 @@
-# Polymarket 情报样刊 | 2026-12-01
+# Polymarket 情报样刊 | 2026-12-02
 
 一句话判断
 继续 paper-only，把版面留给少量高证据候选，把 flat-heavy 主题盘挡在主栏之外。
@@ -33,8 +33,8 @@
   原始题目: Xi Jinping out before 2027?
 
 ## 周度偏好
-- 倾向保留: 低效拖时间盘 | score=-0.5 | total=14
-- 应继续降权: 美国大选 | score=-0.5 | flat=12
+- 倾向保留: 低效拖时间盘 | score=-0.5 | total=16
+- 应继续降权: 美国大选 | score=-0.5 | flat=14
 - 应继续降权: 其他事件 | score=-0.5 | flat=2
 
 ## 编辑注
