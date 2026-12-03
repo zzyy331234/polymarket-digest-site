@@ -16,39 +16,37 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
     ],
     "yes_price": 0.0015,
     "no_price": 0.9985,
-    "liquidity": 2907944.75,
+    "liquidity": 2907952.49,
     "volume": 44548492.76,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
     "chg_24h": 0.0,
-    "chg_7d": 0.0,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "6349038249650226718426900942104344803413105653564595362433352811865798195800",
       "question": "Will Hillary Clinton win the 2028 Democratic presidential nomination?",
       "slug": "will-hillary-clinton-win-the-2028-democratic-presidential-nomination",
       "yes_price": 0.0015,
       "no_price": 0.9985,
-      "liquidity": 2907944.74704,
-      "volume": 44548492.76117599,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
+      "liquidity": 2907952.48704,
+      "volume": 44548492.761176,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
-      "chg_7d": 0.0,
+      "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
@@ -56,7 +54,7 @@
       "pct_rank_7d": 1.0,
       "pct_rank_30d": 1.0,
       "noise_score": 0.0,
-      "hours_to_event": 16943.5,
+      "hours_to_event": 16943.25,
       "event_time": "2028-11-08",
       "spread": null
     },
@@ -77,12 +75,8 @@
       "better classified as carry_no than trend",
       "cluster=us_election"
     ],
-    "risk_flags": [
-      "cooldown_active"
-    ],
-    "advisory_flags": [
-      "cooldown_active"
-    ],
+    "risk_flags": [],
+    "advisory_flags": [],
     "blocking_flags": [],
     "yes_price": 0.0005,
     "no_price": 0.9995,
@@ -91,8 +85,8 @@
     "chg_1h": 0.0,
     "chg_4h": 0.0,
     "chg_24h": 0.0,
-    "chg_7d": -0.6666666666666666,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "2213957649161627793381994368131485505647723208738124952452819345058597751695",
       "question": "Will Oprah Winfrey win the 2028 Democratic presidential nomination?",
@@ -101,20 +95,20 @@
       "no_price": 0.9995,
       "liquidity": 2874133.37128,
       "volume": 54805192.51775801,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
-      "chg_7d": -0.6666666666666666,
+      "chg_7d": null,
       "rsi_14": 0.0,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
       "trend_slope_24h": 0.0,
-      "pct_rank_7d": 0.9189686924493554,
-      "pct_rank_30d": 0.7008426966292135,
+      "pct_rank_7d": 0.921146953405018,
+      "pct_rank_30d": 0.921146953405018,
       "noise_score": 0.0,
-      "hours_to_event": 16943.5,
+      "hours_to_event": 16943.25,
       "event_time": "2028-11-08",
       "spread": null
     },
@@ -135,44 +129,40 @@
       "better classified as carry_no than trend",
       "cluster=us_election"
     ],
-    "risk_flags": [
-      "cooldown_active"
-    ],
-    "advisory_flags": [
-      "cooldown_active"
-    ],
+    "risk_flags": [],
+    "advisory_flags": [],
     "blocking_flags": [],
     "yes_price": 0.0005,
     "no_price": 0.9995,
-    "liquidity": 2812038.01,
+    "liquidity": 2811828.71,
     "volume": 43082808.72,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
     "chg_24h": 0.0,
-    "chg_7d": -0.6666666666666666,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "81633484456710374417231462107666791993850637546563366185897100962157481970040",
       "question": "Will Phil Murphy win the 2028 Democratic presidential nomination?",
       "slug": "will-phil-murphy-win-the-2028-democratic-presidential-nomination-611",
       "yes_price": 0.0005,
       "no_price": 0.9995,
-      "liquidity": 2812038.00597,
-      "volume": 43082808.718866,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
+      "liquidity": 2811828.70597,
+      "volume": 43082808.718866006,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
-      "chg_7d": -0.6666666666666666,
+      "chg_7d": null,
       "rsi_14": 0.0,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
       "trend_slope_24h": 0.0,
-      "pct_rank_7d": 0.9189686924493554,
-      "pct_rank_30d": 0.7008426966292135,
+      "pct_rank_7d": 0.921146953405018,
+      "pct_rank_30d": 0.921146953405018,
       "noise_score": 0.0,
-      "hours_to_event": 16943.5,
+      "hours_to_event": 16943.25,
       "event_time": "2028-11-08",
       "spread": null
     },
@@ -195,39 +185,37 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
     ],
     "yes_price": 0.0005,
     "no_price": 0.9995,
-    "liquidity": 2751581.45,
+    "liquidity": 2751581.49,
     "volume": 43015981.63,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
     "chg_24h": 0.0,
-    "chg_7d": 0.0,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "55087250670040717711131370018408221134109122974378698780636020561523521220754",
       "question": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
       "slug": "will-kim-kardashian-win-the-2028-democratic-presidential-nomination",
       "yes_price": 0.0005,
       "no_price": 0.9995,
-      "liquidity": 2751581.45181,
-      "volume": 43015981.62573801,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
+      "liquidity": 2751581.48681,
+      "volume": 43015981.625738,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
-      "chg_7d": 0.0,
+      "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
@@ -235,7 +223,7 @@
       "pct_rank_7d": 1.0,
       "pct_rank_30d": 1.0,
       "noise_score": 0.0,
-      "hours_to_event": 16943.5,
+      "hours_to_event": 16943.25,
       "event_time": "2028-11-08",
       "spread": null
     },
@@ -258,39 +246,37 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
     ],
     "yes_price": 0.0005,
     "no_price": 0.9995,
-    "liquidity": 2553831.19,
+    "liquidity": 2553831.11,
     "volume": 35481110.05,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
     "chg_24h": 0.0,
-    "chg_7d": 0.0,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "58585097107933138034126275600204468509993701936571284309823871593297754181479",
       "question": "Will Greg Abbott win the 2028 US Presidential Election?",
       "slug": "will-greg-abbott-win-the-2028-us-presidential-election",
       "yes_price": 0.0005,
       "no_price": 0.9995,
-      "liquidity": 2553831.18806,
-      "volume": 35481110.045882024,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
+      "liquidity": 2553831.11306,
+      "volume": 35481110.04588202,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
-      "chg_7d": 0.0,
+      "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
@@ -298,7 +284,7 @@
       "pct_rank_7d": 1.0,
       "pct_rank_30d": 1.0,
       "noise_score": 0.0,
-      "hours_to_event": 16943.5,
+      "hours_to_event": 16943.25,
       "event_time": "2028-11-08",
       "spread": null
     },
@@ -321,39 +307,37 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
     ],
     "yes_price": 0.0005,
     "no_price": 0.9995,
-    "liquidity": 2457404.78,
+    "liquidity": 2457322.45,
     "volume": 39179876.67,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
     "chg_24h": 0.0,
-    "chg_7d": 0.0,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "41340056280794024415573839406074658402877379128871144681466050648033201160259",
       "question": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
       "slug": "will-liz-cheney-win-the-2028-democratic-presidential-nomination-551",
       "yes_price": 0.0005,
       "no_price": 0.9995,
-      "liquidity": 2457404.77515,
-      "volume": 39179876.672622,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
+      "liquidity": 2457322.44515,
+      "volume": 39179876.672621995,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
-      "chg_7d": 0.0,
+      "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
@@ -361,7 +345,7 @@
       "pct_rank_7d": 1.0,
       "pct_rank_30d": 1.0,
       "noise_score": 0.0,
-      "hours_to_event": 16943.5,
+      "hours_to_event": 16943.25,
       "event_time": "2028-11-08",
       "spread": null
     },
@@ -384,12 +368,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -401,8 +383,8 @@
     "chg_1h": 0.0,
     "chg_4h": 0.0,
     "chg_24h": 0.0,
-    "chg_7d": 0.0,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "88927218779847397120407909832537568114340511586397698395193736044476021744522",
       "question": "Will Barack Obama win the 2028 Democratic presidential nomination?",
@@ -410,13 +392,13 @@
       "yes_price": 0.0015,
       "no_price": 0.9985,
       "liquidity": 2429170.18471,
-      "volume": 34540178.74036301,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
+      "volume": 34540178.740363,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
-      "chg_7d": 0.0,
+      "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
@@ -424,7 +406,7 @@
       "pct_rank_7d": 1.0,
       "pct_rank_30d": 1.0,
       "noise_score": 0.0,
-      "hours_to_event": 16943.5,
+      "hours_to_event": 16943.25,
       "event_time": "2028-11-08",
       "spread": null
     },
@@ -447,39 +429,37 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
     ],
     "yes_price": 0.0015,
     "no_price": 0.9985,
-    "liquidity": 2310269.66,
-    "volume": 36562091.25,
+    "liquidity": 2313261.04,
+    "volume": 36562236.15,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
     "chg_24h": 0.0,
-    "chg_7d": 0.0,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "22103094389913052942362639589409218272323168761614999702665821259175535456835",
       "question": "Will Jasmine Crockett win the 2028 Democratic presidential nomination?",
       "slug": "will-jasmine-crockett-win-the-2028-democratic-presidential-nomination",
       "yes_price": 0.0015,
       "no_price": 0.9985,
-      "liquidity": 2310269.65643,
-      "volume": 36562091.25261399,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
+      "liquidity": 2313261.03643,
+      "volume": 36562236.15461401,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
-      "chg_7d": 0.0,
+      "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
@@ -487,7 +467,7 @@
       "pct_rank_7d": 1.0,
       "pct_rank_30d": 1.0,
       "noise_score": 0.0,
-      "hours_to_event": 16943.5,
+      "hours_to_event": 16943.25,
       "event_time": "2028-11-08",
       "spread": null
     },
@@ -510,39 +490,37 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
     ],
     "yes_price": 0.0005,
     "no_price": 0.9995,
-    "liquidity": 2290533.5,
+    "liquidity": 2290535.4,
     "volume": 44994679.06,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
     "chg_24h": 0.0,
-    "chg_7d": 0.0,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "2638997461401140008448476093092229850740161649668999975101243681118238509713",
       "question": "Will Tim Walz win the 2028 US Presidential Election?",
       "slug": "will-tim-walz-win-the-2028-us-presidential-election",
       "yes_price": 0.0005,
       "no_price": 0.9995,
-      "liquidity": 2290533.4977,
+      "liquidity": 2290535.3977,
       "volume": 44994679.058438,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
-      "chg_7d": 0.0,
+      "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
@@ -550,7 +528,7 @@
       "pct_rank_7d": 1.0,
       "pct_rank_30d": 1.0,
       "noise_score": 0.0,
-      "hours_to_event": 16943.5,
+      "hours_to_event": 16943.25,
       "event_time": "2028-11-08",
       "spread": null
     },
@@ -573,39 +551,37 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
     ],
     "yes_price": 0.0005,
     "no_price": 0.9995,
-    "liquidity": 2218480.85,
+    "liquidity": 2218480.92,
     "volume": 55197315.95,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
     "chg_24h": 0.0,
-    "chg_7d": 0.0,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "39223330966352513418907732239455948906399882924787587183466504819170775983376",
       "question": "Will LeBron James win the 2028 US Presidential Election?",
       "slug": "will-lebron-james-win-the-2028-us-presidential-election",
       "yes_price": 0.0005,
       "no_price": 0.9995,
-      "liquidity": 2218480.84666,
+      "liquidity": 2218480.92166,
       "volume": 55197315.948733,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
-      "chg_7d": 0.0,
+      "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
@@ -613,7 +589,7 @@
       "pct_rank_7d": 1.0,
       "pct_rank_30d": 1.0,
       "noise_score": 0.0,
-      "hours_to_event": 16943.5,
+      "hours_to_event": 16943.25,
       "event_time": "2028-11-08",
       "spread": null
     },
@@ -636,12 +612,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -653,8 +627,8 @@
     "chg_1h": 0.0,
     "chg_4h": 0.0,
     "chg_24h": 0.0,
-    "chg_7d": 0.0,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "67028631656597977031363620447645908995417871899828777750494099295092202422178",
       "question": "Will Eric Trump win the 2028 US Presidential Election?",
@@ -663,12 +637,12 @@
       "no_price": 0.9995,
       "liquidity": 2162098.82786,
       "volume": 19040090.730761,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
-      "chg_7d": 0.0,
+      "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
@@ -676,7 +650,7 @@
       "pct_rank_7d": 1.0,
       "pct_rank_30d": 1.0,
       "noise_score": 0.0,
-      "hours_to_event": 16943.5,
+      "hours_to_event": 16943.25,
       "event_time": "2028-11-08",
       "spread": null
     },
@@ -699,12 +673,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -716,8 +688,8 @@
     "chg_1h": 0.0,
     "chg_4h": 0.0,
     "chg_24h": 0.0,
-    "chg_7d": 0.0,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "24863363384036117015867671383779186335047493791693657275104567365292353535818",
       "question": "Will Kim Kardashian win the 2028 US Presidential Election?",
@@ -726,12 +698,12 @@
       "no_price": 0.9995,
       "liquidity": 2057934.7906,
       "volume": 40448347.51725501,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.0,
-      "chg_7d": 0.0,
+      "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
@@ -739,7 +711,7 @@
       "pct_rank_7d": 1.0,
       "pct_rank_30d": 1.0,
       "noise_score": 0.0,
-      "hours_to_event": 16943.5,
+      "hours_to_event": 16943.25,
       "event_time": "2028-11-08",
       "spread": null
     },
@@ -760,44 +732,40 @@
       "better classified as carry_no than trend",
       "cluster=other"
     ],
-    "risk_flags": [
-      "cooldown_active"
-    ],
-    "advisory_flags": [
-      "cooldown_active"
-    ],
+    "risk_flags": [],
+    "advisory_flags": [],
     "blocking_flags": [],
     "yes_price": 0.0125,
     "no_price": 0.9875,
-    "liquidity": 365947.81,
-    "volume": 17842068.73,
+    "liquidity": 360240.16,
+    "volume": 17842074.86,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
     "chg_24h": 0.08695652173913052,
-    "chg_7d": -0.24242424242424243,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "32338220190071351435772801779725302244575775216413325951443816017994629993401",
       "question": "Xi Jinping out before 2027?",
       "slug": "xi-jinping-out-before-2027",
       "yes_price": 0.0125,
       "no_price": 0.9875,
-      "liquidity": 365947.80769,
-      "volume": 17842068.729606003,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
+      "liquidity": 360240.15513,
+      "volume": 17842074.86321,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
       "chg_24h": 0.08695652173913052,
-      "chg_7d": -0.24242424242424243,
-      "rsi_14": 99.66083469398227,
+      "chg_7d": null,
+      "rsi_14": 99.66085476855075,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
       "trend_slope_24h": 0.0,
-      "pct_rank_7d": 0.7955801104972375,
-      "pct_rank_30d": 0.6067415730337079,
+      "pct_rank_7d": 0.8010752688172043,
+      "pct_rank_30d": 0.8010752688172043,
       "noise_score": 0.0,
-      "hours_to_event": 695.5,
+      "hours_to_event": 695.25,
       "event_time": "2027-01-01",
       "spread": null
     },
@@ -819,43 +787,45 @@
       "cluster=other"
     ],
     "risk_flags": [
-      "cooldown_active"
+      "high_noise"
     ],
     "advisory_flags": [
-      "cooldown_active"
+      "high_noise"
     ],
-    "blocking_flags": [],
+    "blocking_flags": [
+      "high_noise"
+    ],
     "yes_price": 0.0115,
     "no_price": 0.9885,
-    "liquidity": 269777.58,
+    "liquidity": 245411.38,
     "volume": 29126813.89,
-    "chg_1h": 0.09523809523809515,
+    "chg_1h": 0.0,
     "chg_4h": 0.09523809523809515,
     "chg_24h": 0.2105263157894737,
-    "chg_7d": -0.08000000000000007,
-    "latest_ts": "2026-12-03T00:30:00",
+    "chg_7d": null,
+    "latest_ts": "2026-12-03T00:45:00",
     "features": {
       "token_id": "350977769852917329387037893294763093471844346281449484439085576212613048126",
       "question": "Putin out as President of Russia by December 31, 2026?",
       "slug": "putin-out-before-2027-346",
       "yes_price": 0.0115,
       "no_price": 0.9885,
-      "liquidity": 269777.58162,
-      "volume": 29126813.888787996,
-      "latest_ts": "2026-12-03T00:30:00",
-      "history_points": 712,
-      "chg_1h": 0.09523809523809515,
+      "liquidity": 245411.38012,
+      "volume": 29126813.888788,
+      "latest_ts": "2026-12-03T00:45:00",
+      "history_points": 558,
+      "chg_1h": 0.0,
       "chg_4h": 0.09523809523809515,
       "chg_24h": 0.2105263157894737,
-      "chg_7d": -0.08000000000000007,
-      "rsi_14": 99.99999999964996,
-      "volatility": 0.009669438834135869,
-      "trend_slope_4h": 1.3912502591747864e-05,
-      "trend_slope_24h": 2.6674795398541877e-06,
-      "pct_rank_7d": 0.7955801104972375,
-      "pct_rank_30d": 0.6558988764044944,
-      "noise_score": 0.0,
-      "hours_to_event": 695.5,
+      "chg_7d": null,
+      "rsi_14": 51.95530486506765,
+      "volatility": 0.016326868796137838,
+      "trend_slope_4h": 1.113891205634324e-05,
+      "trend_slope_24h": 2.865889284227391e-06,
+      "pct_rank_7d": 0.8010752688172043,
+      "pct_rank_30d": 0.8010752688172043,
+      "noise_score": 4.800998518731235,
+      "hours_to_event": 695.25,
       "event_time": "2027-01-01",
       "spread": null
     },
