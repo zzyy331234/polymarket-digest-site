@@ -13,7 +13,7 @@
 ## 可直接关注的 Ready Alerts
 - [do_not_touch] Will Oprah Winfrey win the 2028 Democratic presidential nomination? | NO | conf=0.71 | catalyst=structural
 - [do_not_touch] Will Phil Murphy win the 2028 Democratic presidential nomination? | NO | conf=0.71 | catalyst=structural
-- [do_not_touch] Xi Jinping out before 2027? | NO | conf=0.63 | catalyst=price_dislocation
+- [do_not_touch] Xi Jinping out before 2027? | NO | conf=0.71 | catalyst=structural
 
 ## 观察名单
 - 当前无 watchlist。

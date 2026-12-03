@@ -12,7 +12,7 @@
 - URL: https://polymarket.com/question/will-phil-murphy-win-the-2028-democratic-presidential-nomination-611
 - 原因: ultra low YES price, better classified as carry_no than trend, cluster=us_election
 
-## 3. [carry_no] NO conf=0.63
+## 3. [carry_no] NO conf=0.71
 - 问题: Xi Jinping out before 2027?
 - Cluster: other
 - URL: https://polymarket.com/question/xi-jinping-out-before-2027
