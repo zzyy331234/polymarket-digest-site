@@ -6118,7 +6118,7 @@
     ]
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Will Hillary Clinton win the 2028 Democratic presidential nomination?",
     "slug": "will-hillary-clinton-win-the-2028-democratic-presidential-nomination",
     "cluster": "us_election",
@@ -6131,12 +6131,12 @@
     "review_status": "still_open",
     "expired": false,
     "resolved": false,
-    "hours_elapsed": 6.43,
+    "hours_elapsed": 5.84,
     "post_move_abs": 0.0,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6145,15 +6145,13 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
+    "outcome": "pending",
     "notes": [
-      "market still visible in latest candidate set",
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
+      "market still visible in latest candidate set"
     ]
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Will Oprah Winfrey win the 2028 Democratic presidential nomination?",
     "slug": "will-oprah-winfrey-win-the-2028-democratic-presidential-nomination",
     "cluster": "us_election",
@@ -6166,12 +6164,12 @@
     "review_status": "still_open",
     "expired": false,
     "resolved": false,
-    "hours_elapsed": 6.43,
+    "hours_elapsed": 5.84,
     "post_move_abs": 0.0,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6180,15 +6178,13 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
+    "outcome": "pending",
     "notes": [
-      "market still visible in latest candidate set",
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
+      "market still visible in latest candidate set"
     ]
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Will Phil Murphy win the 2028 Democratic presidential nomination?",
     "slug": "will-phil-murphy-win-the-2028-democratic-presidential-nomination-611",
     "cluster": "us_election",
@@ -6201,12 +6197,12 @@
     "review_status": "still_open",
     "expired": false,
     "resolved": false,
-    "hours_elapsed": 6.43,
+    "hours_elapsed": 5.84,
     "post_move_abs": 0.0,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6215,15 +6211,13 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
+    "outcome": "pending",
     "notes": [
-      "market still visible in latest candidate set",
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
+      "market still visible in latest candidate set"
     ]
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
     "slug": "will-kim-kardashian-win-the-2028-democratic-presidential-nomination",
     "cluster": "us_election",
@@ -6236,12 +6230,12 @@
     "review_status": "still_open",
     "expired": false,
     "resolved": false,
-    "hours_elapsed": 6.43,
+    "hours_elapsed": 5.84,
     "post_move_abs": 0.0,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6250,15 +6244,13 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
+    "outcome": "pending",
     "notes": [
-      "market still visible in latest candidate set",
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
+      "market still visible in latest candidate set"
     ]
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Will Greg Abbott win the 2028 US Presidential Election?",
     "slug": "will-greg-abbott-win-the-2028-us-presidential-election",
     "cluster": "us_election",
@@ -6271,12 +6263,12 @@
     "review_status": "still_open",
     "expired": false,
     "resolved": false,
-    "hours_elapsed": 6.43,
+    "hours_elapsed": 5.84,
     "post_move_abs": 0.0,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6285,15 +6277,13 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
+    "outcome": "pending",
     "notes": [
-      "market still visible in latest candidate set",
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
+      "market still visible in latest candidate set"
     ]
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
     "slug": "will-liz-cheney-win-the-2028-democratic-presidential-nomination-551",
     "cluster": "us_election",
@@ -6306,12 +6296,12 @@
     "review_status": "still_open",
     "expired": false,
     "resolved": false,
-    "hours_elapsed": 6.43,
+    "hours_elapsed": 5.84,
     "post_move_abs": 0.0,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6320,15 +6310,13 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
+    "outcome": "pending",
     "notes": [
-      "market still visible in latest candidate set",
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
+      "market still visible in latest candidate set"
     ]
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Will Barack Obama win the 2028 Democratic presidential nomination?",
     "slug": "will-barack-obama-win-the-2028-democratic-presidential-nomination-265",
     "cluster": "us_election",
@@ -6341,12 +6329,12 @@
     "review_status": "still_open",
     "expired": false,
     "resolved": false,
-    "hours_elapsed": 6.43,
+    "hours_elapsed": 5.84,
     "post_move_abs": 0.0,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6355,15 +6343,13 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
+    "outcome": "pending",
     "notes": [
-      "market still visible in latest candidate set",
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
+      "market still visible in latest candidate set"
     ]
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Will Jasmine Crockett win the 2028 Democratic presidential nomination?",
     "slug": "will-jasmine-crockett-win-the-2028-democratic-presidential-nomination",
     "cluster": "us_election",
@@ -6376,12 +6362,12 @@
     "review_status": "still_open",
     "expired": false,
     "resolved": false,
-    "hours_elapsed": 6.43,
+    "hours_elapsed": 5.84,
     "post_move_abs": 0.0,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6390,15 +6376,13 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
+    "outcome": "pending",
     "notes": [
-      "market still visible in latest candidate set",
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
+      "market still visible in latest candidate set"
     ]
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Will Tim Walz win the 2028 US Presidential Election?",
     "slug": "will-tim-walz-win-the-2028-us-presidential-election",
     "cluster": "us_election",
@@ -6411,12 +6395,12 @@
     "review_status": "still_open",
     "expired": false,
     "resolved": false,
-    "hours_elapsed": 6.43,
+    "hours_elapsed": 5.84,
     "post_move_abs": 0.0,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6425,15 +6409,13 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
+    "outcome": "pending",
     "notes": [
-      "market still visible in latest candidate set",
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
+      "market still visible in latest candidate set"
     ]
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Will LeBron James win the 2028 US Presidential Election?",
     "slug": "will-lebron-james-win-the-2028-us-presidential-election",
     "cluster": "us_election",
@@ -6446,12 +6428,12 @@
     "review_status": "still_open",
     "expired": false,
     "resolved": false,
-    "hours_elapsed": 6.43,
+    "hours_elapsed": 5.84,
     "post_move_abs": 0.0,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6460,15 +6442,13 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
+    "outcome": "pending",
     "notes": [
-      "market still visible in latest candidate set",
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
+      "market still visible in latest candidate set"
     ]
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Will Eric Trump win the 2028 US Presidential Election?",
     "slug": "will-eric-trump-win-the-2028-us-presidential-election",
     "cluster": "us_election",
@@ -6481,12 +6461,12 @@
     "review_status": "still_open",
     "expired": false,
     "resolved": false,
-    "hours_elapsed": 6.43,
+    "hours_elapsed": 5.84,
     "post_move_abs": 0.0,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6495,15 +6475,13 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
+    "outcome": "pending",
     "notes": [
-      "market still visible in latest candidate set",
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
+      "market still visible in latest candidate set"
     ]
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Will Kim Kardashian win the 2028 US Presidential Election?",
     "slug": "will-kim-kardashian-win-the-2028-us-presidential-election",
     "cluster": "us_election",
@@ -6518,10 +6496,10 @@
     "resolved": false,
     "hours_elapsed": null,
     "post_move_abs": null,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6530,14 +6508,11 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
-    "notes": [
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
-    ]
+    "outcome": "pending",
+    "notes": []
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Xi Jinping out before 2027?",
     "slug": "xi-jinping-out-before-2027",
     "cluster": "other",
@@ -6550,12 +6525,12 @@
     "review_status": "still_open",
     "expired": false,
     "resolved": false,
-    "hours_elapsed": 6.43,
+    "hours_elapsed": 5.84,
     "post_move_abs": 0.0,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6564,15 +6539,13 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
+    "outcome": "pending",
     "notes": [
-      "market still visible in latest candidate set",
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
+      "market still visible in latest candidate set"
     ]
   },
   {
-    "saved_at": "2026-12-03T16:30:24",
+    "saved_at": "2026-12-03T17:05:34",
     "question": "Putin out as President of Russia by December 31, 2026?",
     "slug": "putin-out-before-2027-346",
     "cluster": "other",
@@ -6585,12 +6558,12 @@
     "review_status": "still_open",
     "expired": false,
     "resolved": false,
-    "hours_elapsed": 6.43,
+    "hours_elapsed": 5.84,
     "post_move_abs": -0.0009999999999999992,
-    "post_move_6h": 0.0,
+    "post_move_6h": null,
     "post_move_24h": null,
     "post_move_48h": null,
-    "window_6h_ready": true,
+    "window_6h_ready": false,
     "window_24h_ready": false,
     "window_48h_ready": false,
     "mfe_6h": 0.0,
@@ -6599,11 +6572,9 @@
     "mae_24h": 0.0,
     "mfe_48h": 0.0,
     "mae_48h": 0.0,
-    "outcome": "flat",
+    "outcome": "pending",
     "notes": [
-      "market still visible in latest candidate set",
-      "judge_on_6h_window",
-      "6h close stayed within ±0.010"
+      "market still visible in latest candidate set"
     ]
   }
 ]
