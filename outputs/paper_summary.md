@@ -1,9 +1,9 @@
 # Paper Trade Summary
 
-- 生成时间: 2026-12-08T19:33:10
+- 生成时间: 2026-12-08T20:12:16
 - 纪律版本: vNext-mr-core
 - 执行桶: trade=['main_pool'] observe_only=['high_confidence', 'research'] blocked=['below_floor']
-- open / close / skip / halt: 15 / 15 / 545 / 4518
+- open / close / skip / halt: 15 / 15 / 545 / 4519
 - 当前持仓: 0 open / 15 closed
 - 实现交易数: 15
 - 胜率: 6.67%
