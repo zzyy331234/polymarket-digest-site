@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-10T22:30:20",
+  "generated_at": "2026-12-10T23:00:18",
   "window_days": 7,
-  "review_count": 15,
+  "review_count": 14,
   "regime_stats": {
     "carry_no": {
-      "total": 15,
+      "total": 14,
       "hit": 0,
       "miss": 0,
-      "flat": 15,
+      "flat": 14,
       "unresolved": 0,
       "avg_confidence": 0.71
     }
   },
   "cluster_stats": {
     "us_election": {
-      "total": 13,
+      "total": 12,
       "hit": 0,
       "miss": 0,
-      "flat": 13,
+      "flat": 12,
       "unresolved": 0,
       "avg_confidence": 0.71
     },
@@ -35,10 +35,10 @@
       {
         "name": "carry_no",
         "score": -0.5,
-        "total": 15,
+        "total": 14,
         "hit": 0,
         "miss": 0,
-        "flat": 15,
+        "flat": 14,
         "unresolved": 0,
         "avg_confidence": 0.71
       }
@@ -47,10 +47,10 @@
       {
         "name": "carry_no",
         "score": -0.5,
-        "total": 15,
+        "total": 14,
         "hit": 0,
         "miss": 0,
-        "flat": 15,
+        "flat": 14,
         "unresolved": 0,
         "avg_confidence": 0.71
       }
@@ -71,10 +71,10 @@
       {
         "name": "us_election",
         "score": -0.5,
-        "total": 13,
+        "total": 12,
         "hit": 0,
         "miss": 0,
-        "flat": 13,
+        "flat": 12,
         "unresolved": 0,
         "avg_confidence": 0.71
       }
@@ -83,10 +83,10 @@
       {
         "name": "us_election",
         "score": -0.5,
-        "total": 13,
+        "total": 12,
         "hit": 0,
         "miss": 0,
-        "flat": 13,
+        "flat": 12,
         "unresolved": 0,
         "avg_confidence": 0.71
       },
