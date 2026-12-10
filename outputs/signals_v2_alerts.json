@@ -16,12 +16,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -32,7 +30,7 @@
     "volume": 44553936.15,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -44,10 +42,10 @@
       "liquidity": 2899972.45037,
       "volume": 44553936.153176,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
@@ -79,12 +77,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -95,7 +91,7 @@
     "volume": 54805192.52,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -107,10 +103,10 @@
       "liquidity": 2879997.94326,
       "volume": 54805192.517758004,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
@@ -142,12 +138,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -158,7 +152,7 @@
     "volume": 43082808.72,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -170,10 +164,10 @@
       "liquidity": 2792070.55212,
       "volume": 43082808.718866,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
@@ -205,12 +199,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -221,7 +213,7 @@
     "volume": 43015981.63,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -233,10 +225,10 @@
       "liquidity": 2733749.19406,
       "volume": 43015981.625738,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
@@ -268,12 +260,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -284,7 +274,7 @@
     "volume": 35481110.05,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -296,10 +286,10 @@
       "liquidity": 2546569.7562,
       "volume": 35481110.04588202,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
@@ -331,12 +321,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -347,7 +335,7 @@
     "volume": 39179876.67,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -359,10 +347,10 @@
       "liquidity": 2435974.00825,
       "volume": 39179876.672621995,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
@@ -394,12 +382,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -410,7 +396,7 @@
     "volume": 34545064.27,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -422,10 +408,10 @@
       "liquidity": 2426326.09797,
       "volume": 34545064.268363,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
@@ -457,12 +443,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -473,7 +457,7 @@
     "volume": 36563375.34,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -485,10 +469,10 @@
       "liquidity": 2296801.32658,
       "volume": 36563375.343614,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
@@ -520,12 +504,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -536,7 +518,7 @@
     "volume": 44994679.06,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -548,10 +530,10 @@
       "liquidity": 2284958.55288,
       "volume": 44994679.058438,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
@@ -583,12 +565,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -599,7 +579,7 @@
     "volume": 55197315.95,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -611,10 +591,10 @@
       "liquidity": 2211058.64221,
       "volume": 55197315.94873299,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
@@ -646,12 +626,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -662,7 +640,7 @@
     "volume": 19040090.73,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -674,10 +652,10 @@
       "liquidity": 2156765.32977,
       "volume": 19040090.730761,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
@@ -709,12 +687,10 @@
       "cluster=us_election"
     ],
     "risk_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "advisory_flags": [
-      "stale_carry_no",
-      "cooldown_active"
+      "stale_carry_no"
     ],
     "blocking_flags": [
       "stale_carry_no"
@@ -725,7 +701,7 @@
     "volume": 3083257.43,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -737,10 +713,10 @@
       "liquidity": 2052329.30343,
       "volume": 3083257.430992,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
@@ -770,12 +746,8 @@
       "better classified as carry_no than trend",
       "cluster=other"
     ],
-    "risk_flags": [
-      "cooldown_active"
-    ],
-    "advisory_flags": [
-      "cooldown_active"
-    ],
+    "risk_flags": [],
+    "advisory_flags": [],
     "blocking_flags": [],
     "yes_price": 0.0125,
     "no_price": 0.9875,
@@ -783,7 +755,7 @@
     "volume": 17898677.78,
     "chg_1h": 0.0,
     "chg_4h": 0.0,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -795,10 +767,10 @@
       "liquidity": 345411.17144,
       "volume": 17898677.776903,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": 0.0,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
       "rsi_14": 100.0,
       "volatility": 0.0,
@@ -828,12 +800,8 @@
       "better classified as carry_no than trend",
       "cluster=other"
     ],
-    "risk_flags": [
-      "cooldown_active"
-    ],
-    "advisory_flags": [
-      "cooldown_active"
-    ],
+    "risk_flags": [],
+    "advisory_flags": [],
     "blocking_flags": [],
     "yes_price": 0.0105,
     "no_price": 0.9895,
@@ -841,7 +809,7 @@
     "volume": 29187153.12,
     "chg_1h": 0.0,
     "chg_4h": -0.08695652173913036,
-    "chg_24h": 0.0,
+    "chg_24h": null,
     "chg_7d": null,
     "latest_ts": "2026-12-03T22:56:03",
     "features": {
@@ -853,17 +821,17 @@
       "liquidity": 244914.20949,
       "volume": 29187153.115584996,
       "latest_ts": "2026-12-03T22:56:03",
-      "history_points": 451,
+      "history_points": 147,
       "chg_1h": 0.0,
       "chg_4h": -0.08695652173913036,
-      "chg_24h": 0.0,
+      "chg_24h": null,
       "chg_7d": null,
-      "rsi_14": 32.4707128912669,
+      "rsi_14": 32.379909675653465,
       "volatility": 0.0,
       "trend_slope_4h": 0.0,
-      "trend_slope_24h": -3.8626011617055034e-06,
-      "pct_rank_7d": 0.8337028824833703,
-      "pct_rank_30d": 0.8337028824833703,
+      "trend_slope_24h": -8.662702400471473e-06,
+      "pct_rank_7d": 0.6938775510204082,
+      "pct_rank_30d": 0.6938775510204082,
       "noise_score": 0.0,
       "hours_to_event": 673.0658333333333,
       "event_time": "2027-01-01",
