@@ -1,4 +1,4 @@
-# Weekly Intelligence Summary - 2026-12-12
+# Weekly Intelligence Summary - 2026-12-13
 
 ## 周度结论
 - window_days: 7
@@ -7,18 +7,18 @@
 - paper_to_micro_live eligible=False
 
 ## Best Regimes
-- carry_no: score=-0.5 total=14 hit=0 flat=14 unresolved=0 avg_conf=0.6986
+- carry_no: score=-0.5 total=14 hit=0 flat=14 unresolved=0 avg_conf=0.71
 
 ## Worst Regimes
-- carry_no: score=-0.5 total=14 hit=0 flat=14 unresolved=0 avg_conf=0.6986
+- carry_no: score=-0.5 total=14 hit=0 flat=14 unresolved=0 avg_conf=0.71
 
 ## Best Clusters
-- other: score=-0.5 total=2 hit=0 flat=2 unresolved=0 avg_conf=0.63
+- other: score=-0.5 total=2 hit=0 flat=2 unresolved=0 avg_conf=0.71
 - us_election: score=-0.5 total=12 hit=0 flat=12 unresolved=0 avg_conf=0.71
 
 ## Worst Clusters
 - us_election: score=-0.5 total=12 hit=0 flat=12 unresolved=0 avg_conf=0.71
-- other: score=-0.5 total=2 hit=0 flat=2 unresolved=0 avg_conf=0.63
+- other: score=-0.5 total=2 hit=0 flat=2 unresolved=0 avg_conf=0.71
 
 ## 建议动作
 - 把 high-flat 的 regime/cluster 降低注意力权重。
