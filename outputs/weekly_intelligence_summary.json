@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:04:36",
+  "generated_at": "2026-12-15T11:41:39",
   "window_days": 7,
   "review_count": 14,
   "regime_stats": {
@@ -9,7 +9,7 @@
       "miss": 0,
       "flat": 0,
       "unresolved": 14,
-      "avg_confidence": 0.71
+      "avg_confidence": 0.6986
     }
   },
   "cluster_stats": {
@@ -27,7 +27,7 @@
       "miss": 0,
       "flat": 0,
       "unresolved": 2,
-      "avg_confidence": 0.71
+      "avg_confidence": 0.63
     }
   },
   "ranked_regimes": {
@@ -40,7 +40,7 @@
         "miss": 0,
         "flat": 0,
         "unresolved": 14,
-        "avg_confidence": 0.71
+        "avg_confidence": 0.6986
       }
     ],
     "worst": [
@@ -52,7 +52,7 @@
         "miss": 0,
         "flat": 0,
         "unresolved": 14,
-        "avg_confidence": 0.71
+        "avg_confidence": 0.6986
       }
     ]
   },
@@ -76,7 +76,7 @@
         "miss": 0,
         "flat": 0,
         "unresolved": 2,
-        "avg_confidence": 0.71
+        "avg_confidence": 0.63
       }
     ],
     "worst": [
@@ -98,7 +98,7 @@
         "miss": 0,
         "flat": 0,
         "unresolved": 2,
-        "avg_confidence": 0.71
+        "avg_confidence": 0.63
       }
     ]
   },
