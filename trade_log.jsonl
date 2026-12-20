@@ -5401,3 +5401,4 @@
 {"type": "halt", "time": "2026-12-20T11:00:34", "reason": "daily_loss_halt"}
 {"type": "halt", "time": "2026-12-20T11:30:35", "reason": "daily_loss_halt"}
 {"type": "halt", "time": "2026-12-20T12:00:35", "reason": "daily_loss_halt"}
+{"type": "halt", "time": "2026-12-20T12:30:35", "reason": "daily_loss_halt"}
