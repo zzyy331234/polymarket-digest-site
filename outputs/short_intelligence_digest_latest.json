@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:54:49",
+  "generated_at": "2026-12-22T23:56:32",
   "title": "Polymarket 情报样刊",
   "issue_date": "2026-12-22",
   "one_liner": "继续 paper-only，把版面留给少量高证据候选，把 flat-heavy 主题盘挡在主栏之外。",
@@ -278,7 +278,7 @@
       "miss": 0,
       "flat": 0,
       "unresolved": 14,
-      "avg_confidence": 0.71,
+      "avg_confidence": 0.7043,
       "name_cn": "低效拖时间盘"
     }
   ],
@@ -302,7 +302,7 @@
       "miss": 0,
       "flat": 0,
       "unresolved": 2,
-      "avg_confidence": 0.71,
+      "avg_confidence": 0.67,
       "name_cn": "其他事件"
     }
   ],
