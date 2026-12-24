@@ -1,4 +1,4 @@
-# Weekly Intelligence Summary - 2026-12-24
+# Weekly Intelligence Summary - 2026-12-25
 
 ## 周度结论
 - window_days: 7
