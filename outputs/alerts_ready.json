@@ -14,12 +14,8 @@
       "better classified as carry_no than trend",
       "cluster=other"
     ],
-    "risk_flags": [
-      "cooldown_active"
-    ],
-    "advisory_flags": [
-      "cooldown_active"
-    ],
+    "risk_flags": [],
+    "advisory_flags": [],
     "blocking_flags": [],
     "yes_price": 0.0015,
     "no_price": 0.9985,
@@ -28,7 +24,7 @@
     "chg_1h": 0.0,
     "chg_4h": -0.4,
     "chg_24h": -0.4,
-    "chg_7d": -0.5714285714285714,
+    "chg_7d": null,
     "latest_ts": "2026-12-23T23:41:01",
     "features": {
       "token_id": "32338220190071351435772801779725302244575775216413325951443816017994629993401",
@@ -39,24 +35,24 @@
       "liquidity": 617008.000899,
       "volume": 19301520.961713,
       "latest_ts": "2026-12-23T23:41:01",
-      "history_points": 1871,
+      "history_points": 1720,
       "chg_1h": 0.0,
       "chg_4h": -0.4,
       "chg_24h": -0.4,
-      "chg_7d": -0.5714285714285714,
+      "chg_7d": null,
       "rsi_14": 0.0,
       "volatility": 0.04061164310337069,
       "trend_slope_4h": 0.0,
       "trend_slope_24h": 0.0,
-      "pct_rank_7d": 0.0425531914893617,
-      "pct_rank_30d": 0.03955104222340994,
+      "pct_rank_7d": 0.04302325581395349,
+      "pct_rank_30d": 0.04302325581395349,
       "noise_score": 0.0,
       "hours_to_event": 192.3163888888889,
       "event_time": "2027-01-01",
       "spread": null
     },
     "cluster": "other",
-    "pipeline_score": 0.6,
+    "pipeline_score": 0.63,
     "market_url": "https://polymarket.com/question/xi-jinping-out-before-2027",
     "templates": {
       "short": "[carry_no] NO conf=0.63 | Xi Jinping out before 2027? | https://polymarket.com/question/xi-jinping-out-before-2027",
