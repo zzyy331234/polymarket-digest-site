@@ -1,4 +1,4 @@
-# Polymarket Intelligence Brief - 2026-12-26
+# Polymarket Intelligence Brief - 2026-12-27
 
 ## 今日结论
 - 阶段: paper_trade
