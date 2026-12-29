@@ -1,4 +1,4 @@
-# Polymarket Intelligence Brief - 2026-12-29
+# Polymarket Intelligence Brief - 2026-12-30
 
 ## 今日结论
 - 阶段: paper_trade
@@ -11,8 +11,8 @@
 ## 今日优先候选
 - 当前无 candidate/research 级别信号。
 ## 可直接关注的 Ready Alerts
-- [do_not_touch] Xi Jinping out before 2027? | NO | conf=0.71 | catalyst=structural
-- [do_not_touch] Putin out as President of Russia by December 31, 2026? | NO | conf=0.71 | catalyst=structural
+- [do_not_touch] Xi Jinping out before 2027? | NO | conf=0.69 | catalyst=structural
+- [do_not_touch] Putin out as President of Russia by December 31, 2026? | NO | conf=0.69 | catalyst=structural
 
 ## 观察名单
 - 当前无 watchlist。
