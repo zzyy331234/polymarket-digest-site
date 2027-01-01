@@ -5765,3 +5765,4 @@
 {"type": "halt", "time": "2027-01-01T12:30:13", "reason": "daily_loss_halt"}
 {"type": "halt", "time": "2027-01-01T13:00:13", "reason": "daily_loss_halt"}
 {"type": "halt", "time": "2027-01-01T13:41:42", "reason": "daily_loss_halt"}
+{"type": "halt", "time": "2027-01-01T14:00:14", "reason": "daily_loss_halt"}
