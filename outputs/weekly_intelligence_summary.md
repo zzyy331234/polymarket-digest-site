@@ -1,4 +1,4 @@
-# Weekly Intelligence Summary - 2027-01-01
+# Weekly Intelligence Summary - 2027-01-02
 
 ## 周度结论
 - window_days: 7
