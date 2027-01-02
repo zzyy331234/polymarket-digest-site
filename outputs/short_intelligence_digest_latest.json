@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:30:34",
+  "generated_at": "2027-01-02T15:00:56",
   "title": "Polymarket 情报样刊",
   "issue_date": "2027-01-02",
   "one_liner": "继续 paper-only，把版面留给少量高证据候选，把 flat-heavy 主题盘挡在主栏之外。",
@@ -302,25 +302,25 @@
   "best_regimes": [
     {
       "name": "carry_no",
-      "score": -0.22,
-      "total": 15,
+      "score": -0.2188,
+      "total": 16,
       "hit": 0,
       "miss": 0,
       "flat": 1,
-      "unresolved": 14,
-      "avg_confidence": 0.7033,
+      "unresolved": 15,
+      "avg_confidence": 0.6988,
       "name_cn": "低效拖时间盘"
     }
   ],
   "worst_clusters": [
     {
       "name": "us_election",
-      "score": -0.2231,
-      "total": 13,
+      "score": -0.2214,
+      "total": 14,
       "hit": 0,
       "miss": 0,
       "flat": 1,
-      "unresolved": 12,
+      "unresolved": 13,
       "avg_confidence": 0.71,
       "name_cn": "美国大选"
     },
@@ -332,7 +332,7 @@
       "miss": 0,
       "flat": 0,
       "unresolved": 2,
-      "avg_confidence": 0.66,
+      "avg_confidence": 0.62,
       "name_cn": "其他事件"
     }
   ],
